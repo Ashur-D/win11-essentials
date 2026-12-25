@@ -22,6 +22,7 @@
 - ❤️[MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards) | Free graphics card overclocking and monitoring utility
 - ❤️[Process Lasso](https://bitsum.com/) | Real-Time CPU Optimization and Automation
 - ❤️[MAS](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source Windows and Office activator for free, as well as troubleshooting.
+- [Pulse](https://github.com/Sal-zinho/Pulse) | Free, open-source Windows utility (beta) with reversible tweaks and real FPS measurement.
 - [FanControl](https://github.com/Rem0o/FanControl.Releases) | Highly customizable fan controlling software for Windows. 
 - [Powertoys](https://github.com/microsoft/PowerToys) | Windows system utilities to maximize productivity 
 - [Vcredist](https://github.com/abbodi1406/vcredist) | AIO Repack for latest Microsoft Visual C++ Redistributable Runtimes
